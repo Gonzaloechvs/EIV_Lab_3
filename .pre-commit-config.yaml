@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: clang-format
+        name: Formatting C files with Clang-Format
+        entry: clang-format -i
+        language: system
+        types_or: [c, header]
